@@ -13,7 +13,7 @@
 
 - 👯Also Another Project [Xander-bot](https://github.com/Muneebnawaz-develop/xander-bot)
 
-- 👨‍💻 All of my projects are available at [Not yet](Not yet)
+- 👨‍💻 All of my projects are available at [GitHub](GitHub)
 
 - 📝 I regularly write articles on [Not yet](Not yet)
 
