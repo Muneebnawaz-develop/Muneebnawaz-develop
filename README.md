@@ -7,7 +7,8 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🔭 I’m currently working on Python [Ai-development-team-agent](https://github.com/Muneebnawaz-develop/ai-development-team-agent)
+- 🔭 I’m currently looking for Job
+- 🔭 I’m currently working compelete on Python [Ai-development-team-agent](https://github.com/Muneebnawaz-develop/ai-development-team-agent)
 
 - 🌱 I’m currently learning **Python for Ai at Ashrei tech Acadamy NASTP Karachi**
 
