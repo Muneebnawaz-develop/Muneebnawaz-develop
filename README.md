@@ -13,7 +13,7 @@
 
 - 🌱 I’m currently Completed **Python for Ai at Ashrei tech Acadamy NASTP Karachi**
   
-- 👯 Projects: Fyp-1 Completed Fyp-2 working in progress
+- 👯 Projects: Fyp-1 Completed Fyp-2 working in progress [Regional Flood Prediction and Imitation Framework] using AI/ML
   👯 [AI Development Team Agent](https://github.com/Muneebnawaz-develop/ai-development-team-agent)
   👯 [Shop Stock Advisor](https://github.com/Muneebnawaz-develop/shop-stock-predictor?utm_source=chatgpt.com)
   👯 Also Another Project [Xander-bot](https://github.com/Muneebnawaz-develop/xander-bot)
