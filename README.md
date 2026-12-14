@@ -8,15 +8,19 @@
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
 - 🔭 I’m currently looking for Job
+- 🌱 I’m currently pursuing Undergraduate Degree BSCS in 8th Semester at Muhammad Ali Jinnah University, Karachi
 - 🔭 I’m working complete on Python [Ai-development-team-agent](https://github.com/Muneebnawaz-develop/ai-development-team-agent)
 
-- 🌱 I’m currently learning **Python for Ai at Ashrei tech Acadamy NASTP Karachi**
-
-- 👯Also Another Project [Xander-bot](https://github.com/Muneebnawaz-develop/xander-bot)
+- 🌱 I’m currently Completed **Python for Ai at Ashrei tech Acadamy NASTP Karachi**
+  
+- 👯 Projects: Fyp-1 Completed Fyp-2 working in progress
+  👯 [AI Development Team Agent](https://github.com/Muneebnawaz-develop/ai-development-team-agent)
+  👯 [Shop Stock Advisor](https://github.com/Muneebnawaz-develop/shop-stock-predictor?utm_source=chatgpt.com)
+  👯 Also Another Project [Xander-bot](https://github.com/Muneebnawaz-develop/xander-bot)
 
 - 👨‍💻 All of my projects are available at [GitHub](github.com/Muneebnawaz-develop)
 
-- 💬 Ask me about **Python, React**
+- 💬 Ask me about **Python, React, SQA**
 
 - 📫 How to reach me **munnebnawaz@gmail.com**
 
